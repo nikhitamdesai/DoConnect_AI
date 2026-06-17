@@ -1,0 +1,42 @@
+package com.wipro.security;
+ 
+import org.springframework.beans.factory.annotation.Autowired;
+ 
+import org.springframework.security.authentication.*;
+ 
+import org.springframework.web.bind.annotation.*;
+ 
+@RestController
+@RequestMapping("/auth")
+ 
+public class AuthController {
+ 
+    @Autowired
+    private AuthenticationManager
+            authManager;
+ 
+    @Autowired
+    private JwtUtil jwtUtil;
+ 
+    @PostMapping("/login")
+ 
+    public AuthResponse login(
+ 
+            @RequestBody AuthRequest request) {
+ 
+        //authManager.authenticate(
+ 
+                //new UsernamePasswordAuthenticationToken(
+ 
+                        //request.getEmail(),
+ 
+                        //request.getPassword()));
+ 
+        String token =
+                jwtUtil.generateToken(
+                        request.getEmail());
+ 
+        return new AuthResponse(token);
+    }
+}
+ 

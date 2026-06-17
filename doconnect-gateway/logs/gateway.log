@@ -1,0 +1,151 @@
+2026-06-17T00:12:02.195+05:30  INFO 28588 --- [doconnect-gateway] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 6 class path changes (0 additions, 0 deletions, 6 modifications)
+2026-06-17T00:12:02.402+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] c.w.d.DoconnectGatewayApplication        : Starting DoconnectGatewayApplication using Java 21.0.6 with PID 28588 (C:\Users\NI20695780\eclipse-workspace\doconnect-gateway\target\classes started by NI20695780 in C:\Users\NI20695780\eclipse-workspace\doconnect-gateway)
+2026-06-17T00:12:02.402+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] c.w.d.DoconnectGatewayApplication        : No active profile set, falling back to 1 default profile: "default"
+2026-06-17T00:12:02.684+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=20c52a4d-f632-3310-b504-25cdd0dadcdb
+2026-06-17T00:12:02.758+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-06-17T00:12:02.758+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-06-17T00:12:02.758+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-06-17T00:12:02.758+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-06-17T00:12:02.758+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-06-17T00:12:02.758+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-06-17T00:12:02.758+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-06-17T00:12:02.759+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-06-17T00:12:02.759+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-06-17T00:12:02.759+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-06-17T00:12:02.759+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-06-17T00:12:02.759+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-06-17T00:12:02.759+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-06-17T00:12:02.759+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-06-17T00:12:02.808+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-06-17T00:12:02.842+05:30  WARN 28588 --- [doconnect-gateway] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-06-17T00:12:02.928+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8085
+2026-06-17T00:12:02.960+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] c.w.d.DoconnectGatewayApplication        : Started DoconnectGatewayApplication in 0.604 seconds (process running for 4648.785)
+2026-06-17T00:12:02.962+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-17T00:12:17.555+05:30  INFO 28588 --- [doconnect-gateway] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 6 class path changes (0 additions, 6 deletions, 0 modifications)
+2026-06-17T00:12:31.691+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] c.w.d.DoconnectGatewayApplication        : Starting DoconnectGatewayApplication using Java 21.0.6 with PID 28588 (C:\Users\NI20695780\eclipse-workspace\doconnect-gateway\target\classes started by NI20695780 in C:\Users\NI20695780\eclipse-workspace\doconnect-gateway)
+2026-06-17T00:12:31.692+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] c.w.d.DoconnectGatewayApplication        : No active profile set, falling back to 1 default profile: "default"
+2026-06-17T00:12:32.111+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=20c52a4d-f632-3310-b504-25cdd0dadcdb
+2026-06-17T00:12:32.198+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-06-17T00:12:32.199+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-06-17T00:12:32.199+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-06-17T00:12:32.200+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-06-17T00:12:32.200+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-06-17T00:12:32.200+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-06-17T00:12:32.200+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-06-17T00:12:32.200+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-06-17T00:12:32.200+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-06-17T00:12:32.200+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-06-17T00:12:32.200+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-06-17T00:12:32.201+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-06-17T00:12:32.201+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-06-17T00:12:32.201+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-06-17T00:12:32.284+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-06-17T00:12:32.344+05:30  WARN 28588 --- [doconnect-gateway] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-06-17T00:12:32.506+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8085
+2026-06-17T00:12:32.538+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] c.w.d.DoconnectGatewayApplication        : Started DoconnectGatewayApplication in 0.881 seconds (process running for 4678.364)
+2026-06-17T00:12:32.541+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-17T00:12:33.766+05:30  INFO 28588 --- [doconnect-gateway] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (2 additions, 0 deletions, 0 modifications)
+2026-06-17T00:12:33.847+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] c.w.d.DoconnectGatewayApplication        : Starting DoconnectGatewayApplication using Java 21.0.6 with PID 28588 (C:\Users\NI20695780\eclipse-workspace\doconnect-gateway\target\classes started by NI20695780 in C:\Users\NI20695780\eclipse-workspace\doconnect-gateway)
+2026-06-17T00:12:33.847+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] c.w.d.DoconnectGatewayApplication        : No active profile set, falling back to 1 default profile: "default"
+2026-06-17T00:12:34.094+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=20c52a4d-f632-3310-b504-25cdd0dadcdb
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-06-17T00:12:34.170+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-06-17T00:12:34.171+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-06-17T00:12:34.171+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-06-17T00:12:34.171+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-06-17T00:12:34.216+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-06-17T00:12:34.267+05:30  WARN 28588 --- [doconnect-gateway] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-06-17T00:12:34.388+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8085
+2026-06-17T00:12:34.409+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] c.w.d.DoconnectGatewayApplication        : Started DoconnectGatewayApplication in 0.59 seconds (process running for 4680.235)
+2026-06-17T00:12:34.410+05:30  INFO 28588 --- [doconnect-gateway] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-17T00:12:36.620+05:30  INFO 43476 --- [doconnect-gateway] [main] c.w.DoconnectGatewayApplicationTests     : Starting DoconnectGatewayApplicationTests using Java 21.0.6 with PID 43476 (started by NI20695780 in C:\Users\NI20695780\eclipse-workspace\doconnect-gateway)
+2026-06-17T00:12:36.624+05:30  INFO 43476 --- [doconnect-gateway] [main] c.w.DoconnectGatewayApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-06-17T00:12:38.703+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=50e595f2-b934-3c4e-87da-b8763cb3826e
+2026-06-17T00:12:40.725+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-06-17T00:12:40.725+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-06-17T00:12:40.726+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-06-17T00:12:40.726+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-06-17T00:12:40.726+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-06-17T00:12:40.726+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-06-17T00:12:40.726+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-06-17T00:12:40.726+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-06-17T00:12:40.726+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-06-17T00:12:40.726+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-06-17T00:12:40.726+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-06-17T00:12:40.726+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-06-17T00:12:40.727+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-06-17T00:12:40.727+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-06-17T00:12:41.393+05:30  INFO 43476 --- [doconnect-gateway] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-06-17T00:12:41.924+05:30  INFO 43476 --- [doconnect-gateway] [main] c.w.DoconnectGatewayApplicationTests     : Started DoconnectGatewayApplicationTests in 5.948 seconds (process running for 7.876)
+2026-06-17T00:12:56.758+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] com.wipro.DoconnectGatewayApplication    : Starting DoconnectGatewayApplication using Java 21.0.6 with PID 14176 (C:\Users\NI20695780\eclipse-workspace\doconnect-gateway\target\classes started by NI20695780 in C:\Users\NI20695780\eclipse-workspace\doconnect-gateway)
+2026-06-17T00:12:56.763+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] com.wipro.DoconnectGatewayApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-06-17T00:12:56.881+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-17T00:12:56.881+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-17T00:12:58.147+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=039b38a8-5280-3a04-981b-ab594746a6ea
+2026-06-17T00:12:59.208+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-06-17T00:12:59.209+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-06-17T00:12:59.209+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-06-17T00:12:59.209+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-06-17T00:12:59.209+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-06-17T00:12:59.209+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-06-17T00:12:59.209+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-06-17T00:12:59.209+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-06-17T00:12:59.209+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-06-17T00:12:59.209+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-06-17T00:12:59.209+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-06-17T00:12:59.210+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-06-17T00:12:59.210+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-06-17T00:12:59.210+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-06-17T00:12:59.541+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-06-17T00:12:59.812+05:30  WARN 14176 --- [doconnect-gateway] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-06-17T00:13:00.217+05:30  WARN 14176 --- [doconnect-gateway] [restartedMain] onfigReactiveWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-06-17T00:13:00.229+05:30  INFO 14176 --- [doconnect-gateway] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-17T00:13:00.268+05:30 ERROR 14176 --- [doconnect-gateway] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8085 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8085 or configure this application to listen on another port.
+
+2026-06-17T00:13:45.433+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] com.wipro.DoconnectGatewayApplication    : Starting DoconnectGatewayApplication using Java 21.0.6 with PID 45444 (C:\Users\NI20695780\eclipse-workspace\doconnect-gateway\target\classes started by NI20695780 in C:\Users\NI20695780\eclipse-workspace\doconnect-gateway)
+2026-06-17T00:13:45.438+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] com.wipro.DoconnectGatewayApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-06-17T00:13:45.546+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-17T00:13:45.547+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-17T00:13:46.947+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=039b38a8-5280-3a04-981b-ab594746a6ea
+2026-06-17T00:13:48.016+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-06-17T00:13:48.016+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-06-17T00:13:48.016+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-06-17T00:13:48.017+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-06-17T00:13:48.017+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-06-17T00:13:48.017+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-06-17T00:13:48.017+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-06-17T00:13:48.018+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-06-17T00:13:48.018+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-06-17T00:13:48.020+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-06-17T00:13:48.020+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-06-17T00:13:48.021+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-06-17T00:13:48.021+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-06-17T00:13:48.021+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-06-17T00:13:48.356+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-06-17T00:13:48.619+05:30  WARN 45444 --- [doconnect-gateway] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-06-17T00:13:48.954+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8085
+2026-06-17T00:13:49.040+05:30  INFO 45444 --- [doconnect-gateway] [restartedMain] com.wipro.DoconnectGatewayApplication    : Started DoconnectGatewayApplication in 4.242 seconds (process running for 5.244)
+2026-06-17T00:35:43.566+05:30  INFO 45444 --- [doconnect-gateway] [RMI TCP Connection(27)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
