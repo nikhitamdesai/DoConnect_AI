@@ -2,12 +2,13 @@ package com.wipro.serviceimpl;
  
 import org.springframework.beans.factory.annotation.Autowired;
 
+
 import org.springframework.stereotype.Service;
  
 import com.wipro.dao.UserRepository;
 import com.wipro.dao.QuestionRepository;
 import com.wipro.dao.ModerationRepository;
-// import com.wipro.dao.ChatRoomRepository;
+import com.wipro.dao.ChatRoomRepository;
  
 import com.wipro.dto.AnalyticsDTO;
 import com.wipro.service.AnalyticsService;
@@ -25,7 +26,7 @@ public class AnalyticsServiceImpl
     @Autowired
     private ModerationRepository moderationRepo;
  
-    // Uncomment later after chat module
+ 
  
     // @Autowired
     // private ChatMessageRepository chatRepo;
